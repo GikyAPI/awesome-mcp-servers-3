@@ -33,6 +33,7 @@ These servers aim to demonstrate MCP features and the TypeScript and Python SDKs
 - **[Time](https://github.com/modelcontextprotocol/servers/blob/main/src/time)** - Time and timezone conversion capabilities
 
 ## Official Servers
+- **[Giky API](https://github.com/GikyAPI/gikyapi-mcp)** - Unified pay-as-you-go MCP server (`https://gikyapi.com/mcp`, Streamable HTTP & Stdio) for 103 live AI video, image, music, voice & 3D generation models (Wan 3.0, MiniMax H3, Kling 4.0, Seedance 2.5, Veo 3.1, Sora 2, Nano Banana 3, Suno V5, Hunyuan 3D, Tripo 3D) with live cost estimation and async task tracking.
 
 Official integrations are maintained by companies building production ready MCP servers for their platforms.
 
